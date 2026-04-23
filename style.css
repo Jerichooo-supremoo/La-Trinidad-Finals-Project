@@ -1,0 +1,12 @@
+@media (max-width: 480px) {  /* Mobile */
+    body { background-color: salmon; }
+}
+@media (min-width: 481px) and (max-width: 1200px) {  /* Tablets */
+    body { background-color: powderblue; }
+}
+@media (min-width: 1201px) and (max-width: 1600px) {  /* Laptops */
+    body { background-color: limegreen; }
+}
+@media (min-width: 1601px) {  /* Desktops */
+    body { background-color: seagreen; }
+}

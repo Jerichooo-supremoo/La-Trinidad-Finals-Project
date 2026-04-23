@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>La Trinidad Top 3 Tourist Destinations</title>
+    <style>
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Georgia', serif;
+            height: 100vh;
+            color: white;
+            overflow: auto; 
+        }
+
+        
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                        url(./LA-TRINIDAD-696x392.webp);
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 3vh 5vw; 
+            box-sizing: border-box;
+            position: relative;
+        }
+
+       
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 4vw; 
+            margin: 0;
+            font-weight: normal;
+            line-height: 1.1;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .official-seal {
+            width: 12vw; 
+            height: 12vw;
+            background: white;
+            border-radius: 50%;
+            padding: 10px;
+            object-fit: contain;
+        }
+
+        
+        .nav-bar {
+            background-color: rgba(128, 128, 128, 0.8);
+            padding: 1.5vh 0;
+            margin: 2vh -5vw; 
+            text-align: center;
+        }
+
+        .nav-bar a {
+            color: white;
+            text-decoration: underline;
+            font-size: 2.5vw; 
+            font-style: italic;
+        }
+
+        .content-body {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-grow: 1;
+        }
+
+        .destination-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2vh;
+            width: 45%;
+        }
+
+        .destination-item {
+            display: flex;
+            align-items: center;
+            gap: 1vw;
+            transition: transform 0.3s ease;
+        }
+
+        .destination-item:hover {
+            transform: translateX(10px);
+        }
+
+        .check-icon {
+            width: 4vw;
+            height: 4vw;
+            border: 0.3vw solid black;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.5vw;
+        }
+
+        .pill-box {
+            background-size: cover;
+            background-position: center;
+            width: 100%; /* Fills the 45% container */
+            height: 12vh; /* Scales with height */
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            padding-left: 2vw;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pill-box::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(255, 255, 255, 0.4);
+            z-index: 1;
+        }
+
+        .pill-box span {
+            position: relative;
+            z-index: 2;
+            color: #1a1a1a;
+            font-size: 2.2vw;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        /* Quote Styling */
+       .quote-container {
+            width: 40%;
+            text-align: right;
+        }
+
+        .quote-text {
+            font-size: 4vw;
+            font-style: italic;
+            line-height: 1.2;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+        }
+
+        /* Specific Pill Backgrounds */
+        .strawberry { background-image: url('./images (1).jpg'); }
+        .kalugong { background-image: url('./images (2).jpg'); }
+        .costa { background-image: url('./img_20170220_161342.webp'); }
+
+    </style>
+</head>
+<body>
+
+    <div class="hero-section">
+        <div class="header">
+            <h1>La Trinidad Top 3<br>Destinations</h1>
+            <img src="./images.jpg" alt="Province of Benguet Seal" class="official-seal">
+        </div>
+
+        <div class="nav-bar">
+            <a href="trinidad.html">Click here to visit About La Trinidad</a>
+        </div>
+
+        <div class="content-body">
+            
+            <div class="destination-list">
+                <a href="strawberry.html" style="text-decoration: none;">
+                    <div class="destination-item">
+                        <div class="check-icon">✓</div>
+                        <div class="pill-box strawberry"><span>Strawberry Farm</span></div>
+                    </div>
+                </a>
+                
+                <a href="kalugong.html" style="text-decoration: none;">
+                    <div class="destination-item">
+                        <div class="check-icon">✓</div>
+                        <div class="pill-box kalugong"><span>Mt. Kalugong</span></div>
+                    </div>
+                </a>
+
+                <a href="costa.html" style="text-decoration: none;">
+                    <div class="destination-item">
+                        <div class="check-icon">✓</div>
+                        <div class="pill-box costa"><span>Mt. Costa</span></div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="quote-container">
+                <p class="quote-text">"Wherever you go becomes a part of you somehow."</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

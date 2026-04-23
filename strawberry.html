@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Strawberry Farm</title>
+    <style>
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #1a1a1a;
+            overflow-x: hidden;
+        }
+
+        .page-container {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                              url('./LA-TRINIDAD-696x392.webp'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            padding: 50px;
+            box-sizing: border-box;
+            color: white;
+        }
+
+        .title-banner {
+            background-color: rgba(220, 220, 220, 0.9);
+            padding: 10px 50px;
+            margin: -50px -50px 30px -50px;
+            border-bottom: 2px solid #ccc;
+            text-align: center;
+        }
+
+        .title-banner h1 {
+            color: black;
+            font-size: 2.5rem; /* Adjusted from 300px to fit screen */
+            margin: 0;
+            text-decoration: underline;
+            font-weight: normal;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; /* CRITICAL: Allows images to wrap to the next line */
+            gap: 15px;
+            margin-bottom: 40px;
+            padding: 0 10px;
+        }
+
+        .gallery img {
+            width: 140px; /* Fixed width looks better for the polaroid effect */
+            height: 140px;
+            object-fit: cover;
+            border: 4px solid white;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.5);
+            transition: transform 0.3s;
+        }
+
+        .gallery img:nth-child(odd) { transform: rotate(-3deg); }
+        .gallery img:nth-child(even) { transform: rotate(3deg); }
+        .gallery img:hover { transform: rotate(0deg) scale(1.1); z-index: 10; }
+
+        .description-box {
+            background-color: rgba(255, 255, 255, 0.9);
+            color: #222;
+            padding: 2rem;
+            display: flex;
+            flex-wrap: wrap; /* Allows text to drop below the image */
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            align-items: center;
+        }
+
+        .main-photo {
+            flex: 1 1 300px; /* Grow, shrink, and a "base" width of 300px */
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+
+        .text-content {
+            flex: 1.2 1 300px; /* Same logic: base width of 300px before wrapping */
+        }
+
+        .text-content p {
+            font-family: Arial, sans-serif; /* Matching the cleaner sans-serif in your image */
+            font-size: 1.1rem;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .text-content b {
+            color: #000;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 20px;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            border-bottom: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        <div class="title-banner">
+            <h1>Strawberry Farm</h1>
+        </div>
+
+        <div class="gallery">
+            <img src="./strawberry/20190225_115915-016358446220373463681.webp" alt="Farm 1">
+            <img src="./strawberry/images (1).jpg" alt="Farm 2">
+            <img src="./strawberry/images (2).jpg" alt="Farm 3">
+            <img src="./strawberry/images.jpg" alt="Farm 4">
+            <img src="./strawberry/strawberry-farm.jpg" alt="Farm 5">
+        </div>
+
+        <div class="description-box">
+            <img src="./strawberry/images (3).jpg" alt="Strawberries" class="main-photo">
+            
+            <div class="text-content">
+                <p>
+                    The <b>La Trinidad Strawberry Farm</b> is a farm in the town of La Trinidad, Benguet, Philippines primarily used for the cultivation of strawberries. The farm is also open to tourism.
+                </p>
+                <p>
+                    The best time to visit the <u>La Trinidad Strawberry Farm</u> (near Baguio) for strawberry picking is from November to May, with peak season for the largest and most abundant strawberries being February to March. Go in the early morning (around 5:30 AM — 8:00 AM) to avoid crowds and intense sun.
+                </p>
+                <a href="index.html" class="back-btn">← Back to Destinations</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
